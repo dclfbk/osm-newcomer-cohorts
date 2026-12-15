@@ -1,0 +1,426 @@
+year,pathway,editor,n
+2015,corporate,iD,23
+2015,corporate,JOSM,6
+2015,corporate,Potlatch,2
+2015,josm,JOSM,4259
+2015,mobile,OsmAnd,255
+2015,mobile,Go Map!!,244
+2015,mobile,OsmAnd+,216
+2015,mobile,Vespucci,213
+2015,mobile,OsmAnd~,98
+2015,mobile,Vespucci (F-Droid),11
+2015,mobile,OsmAndF~,2
+2015,mobile,OsmAnd~ #,1
+2015,organized,iD,8930
+2015,organized,JOSM,685
+2015,organized,Potlatch,18
+2015,organized,,1
+2015,other,Potlatch,8765
+2015,other,rosemary v,1727
+2015,other,OsmHydrant / http://yapafo,307
+2015,other,Pushpin iOS,242
+2015,other,POI+ (,198
+2015,other,,88
+2015,other,OpenMaps for iOS,80
+2015,other,Merkaartor,33
+2015,web_id,iD,80435
+2016,corporate,iD,28
+2016,corporate,JOSM,4
+2016,corporate,MAPS,1
+2016,corporate,OsmAnd,1
+2016,josm,JOSM,3820
+2016,josm,reverter;JOSM,5
+2016,josm,MIRLublin;JOSM,1
+2016,josm,MLDB with JOSM,1
+2016,josm,Zulfiqar;JOSM,1
+2016,josm,fduvelsonJOSM,1
+2016,mapsme,MAPS,89725
+2016,mobile,OsmAnd+,375
+2016,mobile,OsmAnd,302
+2016,mobile,Go Map!!,224
+2016,mobile,OsmAnd~,200
+2016,mobile,Vespucci,191
+2016,mobile,Vespucci (F-Droid),31
+2016,mobile,OsmAndG~,4
+2016,mobile,OsmAndF~,2
+2016,organized,iD,18515
+2016,organized,JOSM,816
+2016,organized,,9
+2016,organized,Go Map!!,5
+2016,organized,Potlatch,4
+2016,other,Potlatch,3733
+2016,other,rosemary v,1491
+2016,other,OsmHydrant / http://yapafo,315
+2016,other,gnome-maps,154
+2016,other,Pushpin iOS,103
+2016,other,,81
+2016,other,OpenMaps for iOS,51
+2016,other,osmapi,46
+2016,web_id,iD,79603
+2016,web_id,iD eeffbd,1
+2017,corporate,JOSM,40
+2017,corporate,iD,40
+2017,corporate,MAPS,1
+2017,corporate,StreetComplete,1
+2017,josm,JOSM,3577
+2017,josm,reverter;JOSM,6
+2017,josm,Fabien Rohrer;JOSM,1
+2017,josm,Leorios with JOSM,1
+2017,josm,OSM Conflator,1
+2017,mapsme,MAPS,78358
+2017,mobile,StreetComplete,4070
+2017,mobile,OsmAnd+,479
+2017,mobile,OsmAnd,472
+2017,mobile,Go Map!!,431
+2017,mobile,Vespucci,361
+2017,mobile,OsmAnd~,246
+2017,mobile,Vespucci (F-Droid),38
+2017,mobile,OsmAnd Nightly,1
+2017,organized,iD,32663
+2017,organized,JOSM,1712
+2017,organized,Potlatch,1
+2017,other,Potlatch,2472
+2017,other,rosemary v,1395
+2017,other,OsmHydrant / http://yapafo,411
+2017,other,gnome-maps,302
+2017,other,FireYak,91
+2017,other,,86
+2017,other,MapContrib,62
+2017,other,IsraelHiking,56
+2017,web_id,iD,103115
+2018,corporate,JOSM,182
+2018,corporate,iD,113
+2018,corporate,ArcGIS Editor for OpenStreetMap (,1
+2018,corporate,CityZen Android app v,1
+2018,corporate,Go Map!!,1
+2018,josm,JOSM,3532
+2018,josm,reverter;JOSM,11
+2018,josm,Jack using JOSM,1
+2018,josm,OSM Conflator,1
+2018,mapsme,MAPS,47511
+2018,mobile,StreetComplete,2958
+2018,mobile,OsmAnd,650
+2018,mobile,Go Map!!,615
+2018,mobile,OsmAnd+,393
+2018,mobile,OsmAnd~,360
+2018,mobile,Vespucci,352
+2018,mobile,Vespucci (F-Droid),30
+2018,mobile,OsmAnd Nightly,3
+2018,organized,iD,34419
+2018,organized,JOSM,1300
+2018,organized,Jungle Bus,1
+2018,other,Potlatch,1440
+2018,other,rosemary v,1133
+2018,other,gnome-maps,366
+2018,other,OsmHydrant v,299
+2018,other,OsmHydrant / http://yapafo,198
+2018,other,OSM Contributor,95
+2018,other,IsraelHiking,86
+2018,other,FireYak,82
+2018,web_id,iD,109518
+2018,web_id,iD bf,1
+2019,corporate,JOSM,488
+2019,corporate,iD,385
+2019,corporate,MAPS,2
+2019,corporate,,1
+2019,corporate,Potlatch,1
+2019,corporate,RapiD,1
+2019,corporate,StreetComplete,1
+2019,josm,JOSM,3611
+2019,josm,reverter;JOSM,8
+2019,josm,Rocketdata Conflator,3
+2019,josm,reverter_plugin,3
+2019,josm,Stek (JOSM,1
+2019,mapsme,MAPS,33453
+2019,mapsme,AddisMapME based on MAPS,2
+2019,mobile,StreetComplete,2227
+2019,mobile,Go Map!!,728
+2019,mobile,OsmAnd,648
+2019,mobile,OsmAnd~,513
+2019,mobile,OsmAnd+,395
+2019,mobile,Vespucci,369
+2019,mobile,OsmAnd Maps,42
+2019,organized,iD,32402
+2019,organized,JOSM,800
+2019,organized,RapiD,57
+2019,organized,Go Map!!,1
+2019,other,Potlatch,1279
+2019,other,OsmHydrant v,623
+2019,other,gnome-maps,405
+2019,other,MapContrib,157
+2019,other,FireYak,111
+2019,other,IsraelHiking,108
+2019,other,OSM Contributor,104
+2019,other,OSMyBiz,78
+2019,rapid,RapiD,129
+2019,web_id,iD,98249
+2019,web_id,iD c,2
+2020,corporate,JOSM,343
+2020,corporate,iD,222
+2020,corporate,RapiD,4
+2020,corporate,StreetComplete,2
+2020,corporate,MapContrib,1
+2020,corporate,OsmAnd+,1
+2020,corporate,Potlatch,1
+2020,josm,JOSM,2712
+2020,josm,reverter_plugin,11
+2020,josm,Rocketdata Conflator,1
+2020,mapsme,MAPS,19619
+2020,mapsme,AddisMapME based on MAPS,1
+2020,mobile,StreetComplete,3456
+2020,mobile,Vespucci,753
+2020,mobile,Go Map!!,567
+2020,mobile,OsmAnd,509
+2020,mobile,OsmAnd~,455
+2020,mobile,OsmAnd+,296
+2020,mobile,MapComplete,159
+2020,mobile,OsmAnd Maps,94
+2020,organized,iD,58050
+2020,organized,RapiD,1045
+2020,organized,JOSM,579
+2020,organized,Healthsites,6
+2020,organized,MapRoulette,1
+2020,other,Potlatch,867
+2020,other,OsmHydrant v,698
+2020,other,gnome-maps,543
+2020,other,IsraelHiking,230
+2020,other,MapContrib,187
+2020,other,FireYak,139
+2020,other,OSMyBiz,84
+2020,other,OSM Contributor,68
+2020,rapid,RapiD,358
+2020,web_id,iD,103630
+2020,web_id,iD fb,1
+2021,corporate,iD,549
+2021,corporate,JOSM,144
+2021,corporate,Go Map!!,1
+2021,corporate,RapiD,1
+2021,corporate,osmapi,1
+2021,josm,JOSM,2496
+2021,josm,reverter_plugin,22
+2021,josm,Rocketdata Conflator,2
+2021,josm,FUTTERMICKER,1
+2021,josm,Grzybu_;JOSM,1
+2021,josm,MariusTheRoman;JOSM,1
+2021,josm,OSM Conflator,1
+2021,josm,TheBauble;JOSM,1
+2021,mapsme,MAPS,8631
+2021,mobile,StreetComplete,7762
+2021,mobile,Organic Maps android,950
+2021,mobile,Go Map!!,670
+2021,mobile,OsmAnd,616
+2021,mobile,OsmAnd~,577
+2021,mobile,Vespucci,389
+2021,mobile,OsmAnd+,277
+2021,mobile,OsmAnd Maps,162
+2021,organized,iD,57576
+2021,organized,JOSM,463
+2021,organized,RapiD,152
+2021,organized,Osm Go!,7
+2021,organized,Vespucci,2
+2021,organized,,1
+2021,other,OsmHydrant v,618
+2021,other,OMaps ios,503
+2021,other,gnome-maps,397
+2021,other,IsraelHiking,250
+2021,other,Osm Go!,94
+2021,other,FireYak,88
+2021,other,OSMyBiz,66
+2021,other,Potlatch,63
+2021,rapid,RapiD,166
+2021,web_id,iD,94243
+2022,corporate,iD,387
+2022,corporate,JOSM,299
+2022,corporate,StreetComplete,2
+2022,corporate,Organic Maps android,1
+2022,corporate,RapiD,1
+2022,josm,JOSM,2130
+2022,josm,reverter_plugin,9
+2022,josm,Rocketdata Conflator,2
+2022,josm,George Bennett;JOSM,1
+2022,josm,"HM, SS;JOSM",1
+2022,josm,reverter;JOSM,1
+2022,mapsme,MAPS,8306
+2022,mobile,StreetComplete,6533
+2022,mobile,Organic Maps android,2213
+2022,mobile,OsmAnd,686
+2022,mobile,Go Map!!,568
+2022,mobile,OsmAnd~,564
+2022,mobile,Organic Maps ios,435
+2022,mobile,Vespucci,396
+2022,mobile,MapComplete,334
+2022,organized,iD,32348
+2022,organized,JOSM,614
+2022,organized,RapiD,99
+2022,organized,MapRoulette,6
+2022,other,Map builder,1505
+2022,other,OsmHydrant v,686
+2022,other,gnome-maps,288
+2022,other,Mundi App,203
+2022,other,OMaps ios,199
+2022,other,IsraelHiking,195
+2022,other,https://aed,186
+2022,other,MapContrib,83
+2022,rapid,RapiD,187
+2022,web_id,iD,87133
+2023,corporate,iD,243
+2023,corporate,JOSM,190
+2023,corporate,Rapid,17
+2023,corporate,RapiD,9
+2023,corporate,StreetComplete,2
+2023,corporate,Every Door iOS,1
+2023,corporate,Lyft Scope,1
+2023,corporate,OsmAnd~,1
+2023,josm,JOSM,1770
+2023,josm,reverter_plugin,38
+2023,josm,Konstantin Petrov;JOSM,1
+2023,josm,LEVEL,1
+2023,josm,awol;JOSM,1
+2023,josm,find_untagged,1
+2023,mapsme,MAPS,10234
+2023,mobile,StreetComplete,7496
+2023,mobile,Organic Maps android,3780
+2023,mobile,Organic Maps ios,1091
+2023,mobile,Go Map!!,522
+2023,mobile,OsmAnd~,508
+2023,mobile,OsmAnd,500
+2023,mobile,Vespucci,380
+2023,mobile,Every Door Android,309
+2023,organized,iD,28298
+2023,organized,RapiD,3251
+2023,organized,JOSM,665
+2023,organized,Rapid,46
+2023,organized,MapRoulette,5
+2023,organized,Every Door Android,2
+2023,organized,Vespucci,2
+2023,other,Map builder,1633
+2023,other,OsmHydrant v,763
+2023,other,gnome-maps,263
+2023,other,https://aed,213
+2023,other,IsraelHiking,151
+2023,other,AED Map for Android/iOS,95
+2023,other,https://openaedmap,79
+2023,other,OpenStop,70
+2023,rapid,Rapid,236
+2023,rapid,RapiD,127
+2023,web_id,iD,94318
+2024,corporate,iD,151
+2024,corporate,JOSM,112
+2024,corporate,StreetComplete,13
+2024,corporate,Rapid,7
+2024,corporate,Every Door Android,4
+2024,corporate,Every Door iOS,1
+2024,corporate,Go Map!!,1
+2024,josm,JOSM,1427
+2024,josm,reverter_plugin,19
+2024,josm,BlagoMirJOSM,1
+2024,josm,JOSM;JOSM,1
+2024,josm,Lorenz Laube;JOSM,1
+2024,josm,atp-import-fr;JOSM,1
+2024,mapsme,MAPS,4315
+2024,mobile,StreetComplete,7273
+2024,mobile,Organic Maps android,4140
+2024,mobile,Organic Maps ios,1289
+2024,mobile,Go Map!!,628
+2024,mobile,OsmAnd,565
+2024,mobile,OsmAnd~,405
+2024,mobile,Every Door Android,352
+2024,mobile,Vespucci,308
+2024,organized,iD,26980
+2024,organized,JOSM,569
+2024,organized,Rapid,330
+2024,organized,Every Door Android,5
+2024,organized,Vespucci,3
+2024,organized,MapRoulette,2
+2024,organized,RapiD,2
+2024,organized,Every Door iOS,1
+2024,other,Map builder,6240
+2024,other,AED Map for Android/iOS (aedmap v,581
+2024,other,OsmHydrant v,448
+2024,other,gnome-maps,357
+2024,other,https://openaedmap,303
+2024,other,IsraelHiking,142
+2024,other,,75
+2024,other,Osm Go!,74
+2024,rapid,Rapid,327
+2024,web_id,iD,89677
+2025,corporate,iD,327
+2025,corporate,JOSM,134
+2025,corporate,Rapid,20
+2025,corporate,Go Map!!,2
+2025,corporate,StreetComplete,2
+2025,josm,JOSM,1311
+2025,josm,reverter_plugin,3
+2025,josm,Evidential;JOSM,1
+2025,josm,FU eerib;JOSM,1
+2025,josm,GarnotTV;JOSM,1
+2025,josm,Sunny Bui;JOSM,1
+2025,josm,https://github,1
+2025,josm,noteSolver_plugin,1
+2025,mapsme,MAPS,2254
+2025,mobile,StreetComplete,8170
+2025,mobile,Organic Maps android,7758
+2025,mobile,Organic Maps ios,1962
+2025,mobile,CoMaps android,1427
+2025,mobile,MapComplete,690
+2025,mobile,OsmAnd,599
+2025,mobile,Every Door Android,561
+2025,mobile,Go Map!!,531
+2025,organized,iD,16297
+2025,organized,Rapid,583
+2025,organized,JOSM,273
+2025,organized,Go Map!!,3
+2025,organized,Every Door iOS,2
+2025,organized,MapRoulette,1
+2025,other,DeFlock,2349
+2025,other,AED Map for Android/iOS (aedmap v,1467
+2025,other,https://openaedmap,844
+2025,other,gnome-maps,495
+2025,other,OsmHydrant v,133
+2025,other,https://israelhiking,96
+2025,other,IsraelHiking,87
+2025,other,Desert Maps ios,74
+2025,rapid,Rapid,377
+2025,rapid,RapiD,3
+2025,web_id,iD,105143
+2026,corporate,JOSM,180
+2026,corporate,iD,132
+2026,corporate,StreetComplete,2
+2026,josm,JOSM,1184
+2026,josm,reverter_plugin,8
+2026,josm,https://github,3
+2026,josm,BAR,1
+2026,josm,MapEditorTrusteesMA;JOSM,1
+2026,josm,Urban,1
+2026,josm,Yarrow,1
+2026,josm,ZacONeil;JOSM,1
+2026,mapsme,MAPS,2077
+2026,mobile,Organic Maps android,16217
+2026,mobile,StreetComplete,11859
+2026,mobile,CoMaps android,4460
+2026,mobile,Organic Maps ios,3985
+2026,mobile,CoMaps ios,1445
+2026,mobile,MapComplete,1344
+2026,mobile,Every Door Android,651
+2026,mobile,Go Map!!,601
+2026,organized,iD,15152
+2026,organized,JOSM,376
+2026,organized,Rapid,95
+2026,organized,MapRoulette,15
+2026,other,DeFlock,22536
+2026,other,AED Map for Android/iOS (aedmap v,1651
+2026,other,https://openaedmap,1503
+2026,other,gnome-maps,469
+2026,other,FairwayMapper,279
+2026,other,Cartes,234
+2026,other,Desert Maps ios,166
+2026,other,PapaMap,154
+2026,rapid,Rapid,434
+2026,rapid,Rapid CSRF Test,1
+2026,web_id,iD,121873
+2026,web_id,iD (manuel),1
+2026,web_id,iD (openstreetmap,1
+2026,web_id,iD (via website),1
+2026,web_id,iD (web session),1
+2026,web_id,iD/Codex assisted manual entry,1
+2026,web_id,iD/OpenClaw,1

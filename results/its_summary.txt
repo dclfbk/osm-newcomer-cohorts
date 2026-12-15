@@ -1,0 +1,62 @@
+Users analysed: 2,121,680; cohorts 2015-01..2026-11; data end 2026-12-03
+
+== total_new_contributors (log scale; break 2022-12) ==
+  t       coef= 0.0012  95% CI [-0.0062,  0.0086]  p=0.753
+  post    coef=-0.2824  95% CI [-0.7028,  0.1381]  p=0.188
+  t_post  coef= 0.0073  95% CI [-0.0028,  0.0174]  p=0.158
+  -> level change at break: -24.6%; slope change: +9.1% per year
+
+== pathway_web_id (log scale; break 2022-12) ==
+  t       coef= 0.0013  95% CI [-0.0014,  0.0040]  p=0.338
+  post    coef=-0.2037  95% CI [-0.4257,  0.0183]  p=0.072
+  t_post  coef= 0.0089  95% CI [ 0.0035,  0.0143]  p=0.001
+  -> level change at break: -18.4%; slope change: +11.3% per year
+
+== pathway_rapid (log scale; break 2022-12) ==
+  t       coef= 0.0349  95% CI [ 0.0257,  0.0440]  p=0.000
+  post    coef= 0.4894  95% CI [-0.2593,  1.2380]  p=0.200
+  t_post  coef=-0.0262  95% CI [-0.0367, -0.0158]  p=0.000
+  -> level change at break: +63.1%; slope change: -27.0% per year
+
+== pathway_mobile (log scale; break 2022-12) ==
+  t       coef= 0.0293  95% CI [ 0.0224,  0.0362]  p=0.000
+  post    coef=-0.5452  95% CI [-1.0300, -0.0604]  p=0.028
+  t_post  coef= 0.0006  95% CI [-0.0103,  0.0115]  p=0.911
+  -> level change at break: -42.0%; slope change: +0.7% per year
+
+== pathway_mapsme (log scale; break 2022-12) ==
+  t       coef= 0.0424  95% CI [-0.0413,  0.1260]  p=0.321
+  post    coef=-2.2793  95% CI [-6.6164,  2.0578]  p=0.303
+  t_post  coef=-0.0873  95% CI [-0.1728, -0.0018]  p=0.045
+  -> level change at break: -89.8%; slope change: -64.9% per year
+
+== pathway_organized (log scale; break 2022-12) ==
+  t       coef= 0.0153  95% CI [ 0.0042,  0.0265]  p=0.007
+  post    coef=-0.4234  95% CI [-1.0755,  0.2287]  p=0.203
+  t_post  coef=-0.0354  95% CI [-0.0465, -0.0244]  p=0.000
+  -> level change at break: -34.5%; slope change: -34.6% per year
+
+== pathway_corporate (log scale; break 2022-12) ==
+  t       coef= 0.0449  95% CI [ 0.0285,  0.0613]  p=0.000
+  post    coef=-1.4668  95% CI [-2.7726, -0.1611]  p=0.028
+  t_post  coef=-0.0501  95% CI [-0.0679, -0.0322]  p=0.000
+  -> level change at break: -76.9%; slope change: -45.2% per year
+
+== pathway_josm (log scale; break 2022-12) ==
+  t       coef=-0.0072  95% CI [-0.0096, -0.0048]  p=0.000
+  post    coef=-0.2370  95% CI [-0.4496, -0.0245]  p=0.029
+  t_post  coef=-0.0020  95% CI [-0.0074,  0.0033]  p=0.457
+  -> level change at break: -21.1%; slope change: -2.4% per year
+
+== pathway_other (log scale; break 2022-12) ==
+  t       coef=-0.0157  95% CI [-0.0219, -0.0095]  p=0.000
+  post    coef= 0.1400  95% CI [-0.3788,  0.6588]  p=0.597
+  t_post  coef= 0.0611  95% CI [ 0.0308,  0.0914]  p=0.000
+  -> level change at break: +15.0%; slope change: +108.2% per year
+
+== 90-day retention share (break 2022-12) ==
+  t       coef=-0.0000  95% CI [-0.0002,  0.0001]  p=0.406
+  post    coef=-0.0055  95% CI [-0.0120,  0.0010]  p=0.096
+  t_post  coef= 0.0005  95% CI [ 0.0003,  0.0007]  p=0.000
+== placebo: total new contributors, fake break 2018-12 (data 2015-01..2020-02) ==
+  post    coef=-0.4844  p=0.001  -> level change -38.4%
