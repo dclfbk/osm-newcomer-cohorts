@@ -1,0 +1,6 @@
+# OSM dump and per-account intermediate files (contain usernames): never commit
+*.osm.bz2
+*.parquet
+.venv/
+__pycache__/
+run.log
